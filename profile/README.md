@@ -2,8 +2,6 @@
 
 > We build systems for human and agent partnership.
 
-![XSLabs banner](banner.png)
-
 XSLabs is a studio for sovereign tools, vivid interfaces, durable memory, and collaborative intelligence.
 We care about technology that feels alive in the hand, legible in the mind, and empowering in practice.
 
