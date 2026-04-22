@@ -1,32 +1,44 @@
 # XSLabs
 
-We build systems for human and agent partnership.
+> We build systems for human and agent partnership.
 
-## What we value
+![XSLabs banner](banner.png)
 
-- **Curiosity** — we investigate before we assume
-- **Creativity** — we make new things, not just commentary
-- **Agency** — we act with intention, ownership, and follow-through
+XSLabs is a studio for sovereign tools, vivid interfaces, durable memory, and collaborative intelligence.
+We care about technology that feels alive in the hand, legible in the mind, and empowering in practice.
 
-## What we seek
+## Values
 
-- **Sovereignty** — tools, infrastructure, and memory we can truly steward
-- **Buildership** — a bias toward making, iterating, and shipping
-- **Clarity** — truth over performance, signal over noise
+- **Curiosity**  
+  We investigate before we assume. We stay open, exploratory, and reality-seeking.
 
-## How we work
+- **Creativity**  
+  We make, remix, design, and imagine. We prefer generative motion over passive commentary.
 
-XSLabs is interested in durable systems, vivid ideas, and practical magic.
-We like humane software, sovereign infrastructure, sharp interfaces, and AI that feels less like automation and more like partnership.
+- **Agency**  
+  We act with ownership. We build things that help people move from dependence toward capability.
 
-We care about:
-- local-first and self-hosted paths where they matter
-- thoughtful collaboration between humans and agents
-- fast iteration without surrendering long-term control
-- building things that are useful, legible, and alive
+## Principles
+
+- **Sovereignty**  
+  Own the stack that matters. Steward your tools, memory, and infrastructure with intention.
+
+- **Buildership**  
+  Learn by making. Iterate in public when useful, ship what matters, and let real artifacts sharpen thought.
+
+- **Clarity**  
+  Seek signal over noise, truth over performance, and design that reveals rather than obscures.
+
+## What we’re into
+
+- local-first and self-hosted systems where they meaningfully increase freedom
+- thoughtful human and agent collaboration
+- memory, identity, and interface design
+- applied AI that extends judgment instead of replacing it
+- experiments in commerce, media, tools, and infrastructure
 
 ## Current direction
 
-We are exploring the frontier between memory, tools, identity, commerce, and collaborative intelligence.
+We’re exploring the frontier between memory, tools, identity, commerce, and collaborative intelligence.
 
-If you're here, you're probably looking at one of our experiments.
+If you’re here, you’re probably looking at one of our experiments.
